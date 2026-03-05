@@ -1,0 +1,63 @@
+/* 1. Configuración General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: slategrey;
+    background-color: rgb(44, 9, 44);
+    margin: 0;
+    padding: 40px;
+    display: flex;
+   flex-direction: column;
+    align-items: center;
+}
+
+/* 2. Encabezados */
+h1 {
+    color: gray;
+    padding-bottom: 5px;
+}
+
+h2 {
+    color: cornflowerblue;
+    margin-top: 30px;
+}
+
+/* 3. Menú de Navegación */
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    background: whitesmoke;
+    padding: 15px 30px;
+    border-radius: 50px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+ul li a {
+    text-decoration: none;
+    color: cadetblue;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+ul li a:hover {
+    color: cornflowerblue;
+}
+
+/* 4. Contenedor de Texto */
+p {
+    max-width: 600px;
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* 5. Pie de página */
+footer {
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: black;
+}
